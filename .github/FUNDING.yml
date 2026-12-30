@@ -1,0 +1,65 @@
+# These are supported funding model platforms
+
+github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]
+patreon: # Replace with a single Patreon username
+open_collective: # Replace with a single Open Collective username
+ko_fi: # Replace with a single Ko-fi username
+tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel
+community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry
+liberapay: # Replace with a single Liberapay username
+issuehunt: # Replace with a single IssueHunt username
+lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry
+polar: # Replace with a single Polar username
+buy_me_a_coffee: # Replace with a single Buy Me a Coffee username
+thanks_dev: # Replace with a single thanks.dev username
+custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+
+- name: Codecov ATS
+  # You may pin to the exact commit or the version.
+  # uses: codecov/codecov-ats@d5a8e2d68e510a4ed2d0657bb9e9e8760a3f6ffc
+  uses: codecov/codecov-ats@v0.3.0
+  with:
+    # Repository upload token - get it from codecov.io. Required
+    token: # optional
+    # Repository static token - get it from codecov.io. Required
+    static_token: 
+    # Change the upload host (Enterprise use only)
+    enterprise_url: # optional
+    # File pattern to search for. Defaults to "*"
+    file_pattern: # optional
+    # Avoid certain folders when uploading static analysis
+    folders_to_exclude: # optional
+    # Force upload of files during static analysis regardless if they are new
+    force: # optional
+    # Max time (in seconds) to wait for the label analysis. Default is to wait forever.
+    label_max_wait_time: # optional
+    # Override the assumed OS. Options are linux | macos | windows.
+    os: # optional
+    # Variable to save down tests string. Defaults to CODECOV_ATS_TESTS
+    output_variable: # optional
+    # Override the assumed base commit.
+    override_base_commit: # optional
+    # Branch to which this commit belongs to
+    override_branch: # optional
+    # Commit SHA (with 40 chars)
+    override_commit: # optional
+    # SHA (with 40 chars) of what should be the parent of this commit
+    override_parent: # optional
+    # Specify the pull request number mannually.
+    override_pr: # optional
+    # owner/repo slug used instead of the private repo token in Self-hosted
+    override_slug: # optional
+    # Folders not to search during static analysis
+    static_folders_to_exclude: # optional
+    # Folder to search during static analysis
+    static_folder_to_search: # optional
+    # Force running of static analysis
+    static_force: # optional
+    # Number of processes to use during static analysis
+    static_number_processes: # optional
+    # File pattern to search for during static analysis
+    static_search_pattern: # optional
+    # Specify whether the Codecov output should be verbose
+    verbose: # optional
+    # Specify which version of the Codecov CLI should be used. Defaults to `latest`
+    version: # optional
